@@ -1,8 +1,10 @@
 /* ================================================================
-   ADVOCATE PRO — Design System ("Aurora")
-   Glass surfaces over a slow aurora sky: ice-blue by day, deep night
-   by dark. Sora for display, Public Sans for reading, JetBrains Mono
-   for labels and figures. One teal accent; indigo only in gradients.
+   ADVOCATE PRO — Design System ("Chambers")
+   Glass surfaces over a slow, warm glow. Colours come from the
+   courtroom: ivory brief paper, the advocate's black robe, oxblood
+   (the red tape on a case file) and brass (nameplates and seals).
+   Light = ivory + oxblood. Dark = robe black + brass.
+   Sora for display, Public Sans for reading, JetBrains Mono for labels.
    Theme class lives on <html> (.dark-theme) so the sky can read it.
    ================================================================ */
 @import url('https://fonts.googleapis.com/css2?family=Sora:wght@400;500;600;700&family=Public+Sans:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500;600&family=Noto+Sans+Gujarati:wght@400;500;600;700&family=Noto+Serif+Gujarati:wght@500;600&display=swap');
@@ -15,41 +17,41 @@
   --font-paper:   'Noto Serif Gujarati', Georgia, 'Times New Roman', serif; /* printed documents only */
 
   color-scheme: light;
-  --background:   #eef3fc;
-  --surface:      #ffffff;
-  --surface-muted:#e3ebf8;
-  --ink:          #081120;
-  --ink-soft:     #1b2a42;
-  --muted:        #46566e;
-  --faint:        #5b6b82;
-  --line:         #c6d2e5;
+  --background:   #f4efe5;
+  --surface:      #fffdf8;
+  --surface-muted:#ebe3d4;
+  --ink:          #17171c;
+  --ink-soft:     #2b2a30;
+  --muted:        #5b564d;
+  --faint:        #6f695e;
+  --line:         #d9cfbc;
 
-  --accent:        #0f766e;
-  --accent-hover:  #115e59;
-  --accent-rgb:    15,118,110;
-  --accent-fg:     #f0fdfa;
-  --accent-soft:   rgba(15,118,110,.10);
-  --accent-glow:   rgba(13,148,136,.22);
+  --accent:        #7b1e2b;
+  --accent-hover:  #5f1520;
+  --accent-rgb:    123,30,43;
+  --accent-fg:     #fff8f0;
+  --accent-soft:   rgba(123,30,43,.09);
+  --accent-glow:   rgba(123,30,43,.20);
 
-  --a-teal: #0d9488;  --a-iris: #6366f1;  --a-rose: #e11d48;
-  --halo-a: rgba(45,212,191,.20);  --halo-b: rgba(99,102,241,.18);  --halo-c: rgba(225,29,72,.10);
-  --glass:        rgba(255,255,255,.68);
-  --glass-strong: rgba(255,255,255,.86);
-  --glass-edge:   rgba(15,42,74,.12);
-  --hairline:     rgba(255,255,255,.8);
-  --card-top:     rgba(255,255,255,.82);
-  --card-bottom:  rgba(244,248,255,.62);
-  --grid-line:    rgba(15,42,74,.06);
-  --control-line: #8fa0b8;
-  --action-a: #0f766e;  --action-b: #0e7490;  --action-ink: #f0fdfa;  --action-shadow: rgba(13,148,136,.35);
-  --text-a: #0f766e;  --text-b: #4338ca;
+  /* glow colours: brass, oxblood, navy (names kept from the aurora set) */
+  --a-teal: #a8803a;  --a-iris: #7b1e2b;  --a-rose: #1e2a44;
+  --halo-a: rgba(168,128,58,.20);  --halo-b: rgba(123,30,43,.13);  --halo-c: rgba(30,42,68,.10);
+  --glass:        rgba(255,252,246,.66);
+  --glass-strong: rgba(255,253,248,.86);
+  --glass-edge:   rgba(60,40,20,.13);
+  --hairline:     rgba(255,255,255,.75);
+  --card-top:     rgba(255,253,248,.84);
+  --card-bottom:  rgba(250,245,236,.64);
+  --grid-line:    rgba(60,40,20,.05);
+  --control-line: #b3a68f;
+  --action-a: #7b1e2b;  --action-b: #9a2b39;  --action-ink: #fff8f0;  --action-shadow: rgba(123,30,43,.35);
+  --text-a: #7b1e2b;  --text-b: #a8803a;
 
-  --shadow-soft: 0 1px 0 rgba(255,255,255,.7) inset, 0 18px 44px -32px rgba(8,17,32,.35);
-  --shadow-lift: 0 1px 0 rgba(255,255,255,.8) inset, 0 30px 70px -36px rgba(8,17,32,.38);
+  --shadow-soft: 0 1px 0 rgba(255,255,255,.7) inset, 0 18px 44px -32px rgba(23,23,28,.35);
+  --shadow-lift: 0 1px 0 rgba(255,255,255,.8) inset, 0 30px 70px -36px rgba(23,23,28,.38);
 
-  --success: #166534;  --warning: #92400e;  --danger: #b91c1c;  --info: #4338ca;
-  --success-bg: rgba(22,101,52,.09); --warning-bg: rgba(146,64,14,.09); --danger-bg: rgba(185,28,28,.08); --info-bg: rgba(67,56,202,.08);
-
+  --success: #2f6b45;  --warning: #8a5a12;  --danger: #a3261f;  --info: #1e3a66;
+  --success-bg: rgba(47,107,69,.09); --warning-bg: rgba(138,90,18,.09); --danger-bg: rgba(163,38,31,.08); --info-bg: rgba(30,58,102,.08);
   /* legacy aliases used across the pages */
   --paper: var(--background);
   --bg-primary: var(--background);
@@ -64,7 +66,7 @@
   --border-hover: color-mix(in srgb, var(--accent) 34%, var(--glass-edge));
   --gold: var(--accent);  --gold-light: var(--accent);  --gold-dark: var(--accent-hover);
   --purple: var(--a-iris);  --purple-light: var(--text-b);
-  --navy: var(--ink-soft);  --brass: var(--accent);  --brass-rgb: var(--accent-rgb);  --ink-rgb: 99,102,241;
+  --navy: var(--ink-soft);  --brass: var(--accent);  --brass-rgb: var(--accent-rgb);  --ink-rgb: 30,42,68;
   --shadow: var(--shadow-soft);  --shadow-lg: var(--shadow-lift);  --shadow-gold: none;
   --sidebar-text: var(--muted);  --sidebar-muted: var(--faint);  --sidebar-border: var(--glass-edge);
 
@@ -74,39 +76,40 @@
 
 :root.dark-theme {
   color-scheme: dark;
-  --background:   #060a13;
-  --surface:      #0b1322;
-  --surface-muted:#121d31;
-  --ink:          #f3f7fe;
-  --ink-soft:     #d7e2f4;
-  --muted:        #afbdd4;
-  --faint:        #8697b0;
-  --line:         #22304a;
+  --background:   #0c0c0e;
+  --surface:      #151518;
+  --surface-muted:#1d1c20;
+  --ink:          #f2ede3;
+  --ink-soft:     #ddd5c6;
+  --muted:        #b6ae9f;
+  --faint:        #8c8577;
+  --line:         #2e2b28;
 
-  --accent:       #5eead4;
-  --accent-hover: #99f6e4;
-  --accent-rgb:   94,234,212;
-  --accent-fg:    #04131a;
-  --accent-soft:  rgba(94,234,212,.12);
-  --accent-glow:  rgba(94,234,212,.30);
+  --accent:       #d4af6a;
+  --accent-hover: #e6c88d;
+  --accent-rgb:   212,175,106;
+  --accent-fg:    #17130b;
+  --accent-soft:  rgba(212,175,106,.12);
+  --accent-glow:  rgba(212,175,106,.26);
 
-  --halo-a: rgba(45,212,191,.30);  --halo-b: rgba(129,140,248,.28);  --halo-c: rgba(251,113,133,.14);
-  --glass:        rgba(13,22,39,.62);
-  --glass-strong: rgba(17,28,48,.78);
-  --glass-edge:   rgba(148,178,220,.16);
-  --hairline:     rgba(255,255,255,.07);
-  --card-top:     rgba(19,31,52,.78);
-  --card-bottom:  rgba(9,16,30,.72);
-  --grid-line:    rgba(148,178,220,.08);
-  --control-line: #3a4f6e;
-  --action-a: #5eead4;  --action-b: #7dd3fc;  --action-ink: #04131a;  --action-shadow: rgba(94,234,212,.35);
-  --text-a: #5eead4;  --text-b: #a5b4fc;
+  --a-teal: #b8924a;  --a-iris: #8f2232;  --a-rose: #2a3a5e;
+  --halo-a: rgba(212,175,106,.16);  --halo-b: rgba(150,40,55,.30);  --halo-c: rgba(60,80,120,.16);
+  --glass:        rgba(24,23,27,.62);
+  --glass-strong: rgba(30,29,33,.80);
+  --glass-edge:   rgba(212,175,106,.14);
+  --hairline:     rgba(255,255,255,.06);
+  --card-top:     rgba(30,29,34,.80);
+  --card-bottom:  rgba(16,16,19,.74);
+  --grid-line:    rgba(212,175,106,.05);
+  --control-line: #4a443b;
+  --action-a: #c9a25a;  --action-b: #e2c487;  --action-ink: #17130b;  --action-shadow: rgba(212,175,106,.32);
+  --text-a: #d4af6a;  --text-b: #f5e6c8;
 
   --shadow-soft: 0 1px 0 rgba(255,255,255,.04) inset, 0 18px 44px -30px rgba(0,0,0,.9);
   --shadow-lift: 0 1px 0 rgba(255,255,255,.06) inset, 0 32px 80px -42px rgba(0,0,0,.95);
 
-  --success: #6ee7b7;  --warning: #fcd34d;  --danger: #fda4af;  --info: #a5b4fc;
-  --success-bg: rgba(110,231,183,.10); --warning-bg: rgba(252,211,77,.10); --danger-bg: rgba(253,164,175,.10); --info-bg: rgba(165,180,252,.10);
+  --success: #8fcfa3;  --warning: #e8bf6a;  --danger: #f0a19a;  --info: #a9bde0;
+  --success-bg: rgba(143,207,163,.10); --warning-bg: rgba(232,191,106,.10); --danger-bg: rgba(240,161,154,.10); --info-bg: rgba(169,189,224,.10);
 }
 
 /* ── Base ── */
@@ -190,7 +193,7 @@ body::after{inset:0;background-image:linear-gradient(to right, var(--grid-line) 
 .form-control:hover{border-color:color-mix(in srgb,var(--ink) 30%,var(--control-line));}
 .form-control:focus{outline:none;border-color:var(--accent);box-shadow:0 0 0 3px var(--accent-soft);}
 .form-control::placeholder{color:var(--faint);}
-select.form-control{cursor:pointer;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%238697b0' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;background-size:16px;padding-right:34px;}
+select.form-control{cursor:pointer;appearance:none;background-image:url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' fill='none' viewBox='0 0 20 20'%3E%3Cpath stroke='%238c8577' stroke-linecap='round' stroke-linejoin='round' stroke-width='1.5' d='M6 8l4 4 4-4'/%3E%3C/svg%3E");background-repeat:no-repeat;background-position:right 10px center;background-size:16px;padding-right:34px;}
 select.form-control option{background:var(--surface);color:var(--ink);}
 textarea.form-control{resize:vertical;min-height:96px;line-height:1.6;}
 

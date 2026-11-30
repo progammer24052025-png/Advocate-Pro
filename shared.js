@@ -809,7 +809,7 @@ function applyTheme(mode) {
   const btn = document.getElementById('themeToggle');
   if (btn) btn.innerHTML = _themeLabel(isDark);
   const meta = document.querySelector('meta[name="theme-color"]');
-  if (meta) meta.content = isDark ? '#060a13' : '#eef3fc';
+  if (meta) meta.content = isDark ? '#0c0c0e' : '#f4efe5';
 }
 function toggleTheme() {
   const next = document.documentElement.classList.contains('dark-theme') ? 'light' : 'dark';
