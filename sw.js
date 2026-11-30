@@ -3,7 +3,7 @@
 // Handles PWA offline support + hearing & task notifications
 // ================================================================
 
-const CACHE_NAME = 'advocate-pro-v5';
+const CACHE_NAME = 'advocate-pro-v6';
 const DB_NAME = 'AdvocateProDB';
 const DB_VERSION = 3;
 
