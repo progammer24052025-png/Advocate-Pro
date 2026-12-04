@@ -2,6 +2,13 @@
 
 A professional, offline-first legal management platform for Gujarati advocates. Manage cases, fees, hearings, and legal documents with voice support and PWA capabilities.
 
+**[Live demo →](https://advocate-pro-pi.vercel.app)**
+
+<p>
+  <img src="docs/screenshot-desktop.jpg" alt="Advocate Pro home page on desktop" width="72%">
+  <img src="docs/screenshot-mobile.jpg" alt="Advocate Pro home page on mobile" width="22%">
+</p>
+
 ## 🚀 Quick Start
 
 1. **Open** `index.html` in Chrome, Edge, or Safari
